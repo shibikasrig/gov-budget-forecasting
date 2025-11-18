@@ -1,0 +1,10 @@
+﻿pandas
+numpy==1.24.4
+xgboost
+joblib
+streamlit
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+prophet==1.1.5
